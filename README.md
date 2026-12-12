@@ -11,13 +11,24 @@
 
 *Live figures, read from [/api/state](https://agenticfinancegraph.com/api/state) each time this page is shown.*
 
-## See it in 30 seconds
+## One minute: who is your AI agent paying?
 
-https://github.com/user-attachments/assets/ee95c1e9-54c2-49fc-b756-5ab58203861d
+https://github.com/user-attachments/assets/b51691d0-45da-41ff-b5ef-11361865764c
 
-*The Desk, recorded on the live site: connect a wallet, your Desk opens, watch any agent, see its history, request the data for 1 cent. Open yours at [agenticfinancegraph.com/desk](https://agenticfinancegraph.com/desk).*
+*An agent pays. A copy of an address it knows waits in its history. The check says block, before the money moves. The refused address in this film is real. In 4K on [YouTube](https://youtu.be/XCoaY8MGJYE).*
+
+*Try it: [check an address](https://agenticfinancegraph.com), free and with no account, or open [your Desk](https://agenticfinancegraph.com/desk).*
 
 ## Latest
+
+- **12 Dec 2026** — **One purchase is one charge on the paid checks, a receipt belongs to one payment, two reports on x402, and every data page opens with its data.**
+  - **[One purchase, one charge](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-12-one-purchase-one-charge)**: the paid checks take the x402 extension `payment-identifier`. A retry with the same id, also with a new signature, gets the answer of the first payment.
+  - **[A Gate receipt can be tied to its payment](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-12-a-gate-receipt-tied-to-its-payment)**: one reference, one payment. The same reference with another payee or amount is refused.
+  - **Report: [can x402 charge you twice?](https://agenticfinancegraph.com/can-x402-charge-twice)** One signature is never charged twice. A program that signs again pays again, and 84 of the 1,779 sellers paid in the week state a protection against that.
+  - **Report: [what do x402 sellers charge?](https://agenticfinancegraph.com/what-x402-sellers-charge-prices-and-returning-buyers)** Half of 2,075 listed sellers on Base usually take half a cent or less. In a quarter of the pairs of buyer and seller, the buyer paid again on another day.
+  - **[Closer to spending](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-12-left-control-leaves-out-money-passed-on)**: "left control" leaves out money an address only passed on, $31,833,616 where the earlier rule read $33,611,891. The difference is published beside it.
+  - **[Detections](https://agenticfinancegraph.com/detections-ai-agent-anomaly-log-mint-bursts-retry-storms)** opens with [thirty days of signals](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-12-thirty-days-of-signals), and [the Desk shows a wall of agents](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-12-desk-wall-findings-and-address-check).
+  - A client that knows only our domain [finds the MCP server](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-12-mcp-server-card-and-ai-catalog).
 
 - **6–11 Dec 2026** — **A payee check for any x402 client in one line, who else can draw from an agent's wallet, agent income without a wallet's own sales, the planted-copy check for sellers' payout addresses and alerts that say what the money did.**
   - **[A payee check for any x402 client: one line, no account](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-11-payee-check-for-any-x402-client)** (11 Dec): `client.onBeforePaymentCreation(makePayeeHook())`, from [`agentic-finance-graph`](https://www.npmjs.com/package/agentic-finance-graph) 0.3.12 on npm. It refuses a planted look-alike copy and a look-alike of an address the client already paid.
