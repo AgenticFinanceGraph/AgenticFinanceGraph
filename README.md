@@ -21,6 +21,18 @@ https://github.com/user-attachments/assets/b51691d0-45da-41ff-b5ef-11361865764c
 
 ## Latest
 
+- **13–24 Dec 2026** — **Version 2.0 and Agentic Finance Guard: a check before an agent pays, rules for its cards, and the proof of a payment on one page.**
+  - **[Agentic Finance Guard](https://agenticfinanceguard.com)** (23 Dec) is the site for people who own agents: [ask before a payment](https://agenticfinanceguard.com/ai-agent-security#try), see payments worth a look, and get alerts on a desk, on Telegram or in your own system.
+  - **[Rules for the card your agent pays with](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-23-cards)** (23 Dec): before each purchase Stripe asks our Gate, and your limits decide.
+  - **[The payment file](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-24-payment-file)** (24 Dec): what the agent asked for, what we answered, what was paid, and whether it arrived only once. One page in plain words, to save as a PDF.
+  - **The Gate** [asks once when the same payment goes out over and over](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-24-gate-asks-once), [its yes is good for ten minutes](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-24-a-yes-gets-old), and [what cannot be checked is not a yes](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-24-not-checked) (24 Dec).
+  - **[Two new tools for your AI](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-24-two-tools-for-your-ai)** (24 Dec): is this the seller's usual price, and who else can move the money of a wallet? 31 tools in all, free.
+  - **[Package 0.5.0 on npm](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-24-package-050)** (24 Dec): a seller can test an x402 shop with about 17 wrong payments, and an owner gets a warning in a chat of their own.
+  - **Report: [one seller decides how many x402 payments a day are counted](https://agenticfinancegraph.com/x402-on-base-by-route)** (24 Dec). Ten days of November and December on Base, every signed USDC payment sorted by who sent it.
+  - **[The year on one page](https://agenticfinancegraph.com/2026)** (24 Dec), with our plan for 2027.
+  - **[Free pilots](https://agenticfinanceguard.com/pilots)**: five places, four weeks.
+  - The tour with pictures: [what's new in 2.0](https://agenticfinancegraph.com/whats-new). Every entry with its time: [the December changelog](https://agenticfinancegraph.com/changelog-december-2026).
+
 - **12 Dec 2026** — **One purchase is one charge on the paid checks, a receipt belongs to one payment, two reports on x402, and every data page opens with its data.**
   - **[One purchase, one charge](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-12-one-purchase-one-charge)**: the paid checks take the x402 extension `payment-identifier`. A retry with the same id, also with a new signature, gets the answer of the first payment.
   - **[A Gate receipt can be tied to its payment](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-12-a-gate-receipt-tied-to-its-payment)**: one reference, one payment. The same reference with another payee or amount is refused.
@@ -169,6 +181,7 @@ All changes, dated: [the changelog](https://agenticfinancegraph.com/changelog-se
 - **Rank.** Every ERC-8004 agent registered on Base, walked up a ladder from "registered" to "seen paying" (L7), "still funded" (L8) and "repeat trade" (L9). [The rank →](https://agenticfinancegraph.com/ranked-ai-agents-observed-paying-l7-liveness)
 - **Count.** Payments in USDC, USDT, EURC and DAI, split by their receipts into real spending, positions the payer still holds, and routing hops that are not spending at all. [Where agent money goes →](https://agenticfinancegraph.com/where-ai-agent-money-goes-real-spending-vs-routing-2026)
 - **Detect.** Drains, retry storms, registrations that changed owner, unknown EIP-7702 delegations, address poisoning. Measured against labelled synthetic data before they are trusted. [Detections →](https://agenticfinancegraph.com/detections-ai-agent-anomaly-log-mint-bursts-retry-storms)
+- **Guard.** A check before an agent pays, from a wallet or by card, answered allow, warn or block with every reason and a signed receipt. [Agentic Finance Guard →](https://agenticfinanceguard.com)
 - **Publish.** Dated research notes, a free API, an MCP server, signed three-hourly agent statements, Telegram alerts, and evidence packs about one agent or address for 1 to 30 cents over x402. [Research →](https://agenticfinancegraph.com/research)
 
 ## Use it
@@ -176,9 +189,10 @@ All changes, dated: [the changelog](https://agenticfinancegraph.com/changelog-se
 | | |
 |---|---|
 | Website | [agenticfinancegraph.com](https://agenticfinancegraph.com) |
-| The Desk (watch your agents) | [agenticfinancegraph.com/desk](https://agenticfinancegraph.com/desk) |
+| Agentic Finance Guard (check a payment, cards, alerts, your agents) | [agenticfinanceguard.com](https://agenticfinanceguard.com) |
+| The Graph desk (the whole market, every chart) | [agenticfinancegraph.com/desk](https://agenticfinancegraph.com/desk) |
 | Telegram alerts | [@AgenticGraphBot](https://t.me/AgenticGraphBot) — `/watch 57657` and hear about incidents on that agent; daily figures in [the channel](https://t.me/AgenticFinanceGraph) |
-| MCP server | `https://agenticfinancegraph.com/mcp` — [setup guide](https://agenticfinancegraph.com/mcp-server-connect-your-ai-to-agent-money-data) · official MCP Registry: `com.agenticfinancegraph/agentic-finance-graph` |
+| MCP server | `https://agenticfinancegraph.com/mcp` — [setup guide](https://agenticfinancegraph.com/mcp-server) · official MCP Registry: `com.agenticfinancegraph/agentic-finance-graph` |
 | CLI | `npx -y agentic-finance-graph state` ([on npm](https://www.npmjs.com/package/agentic-finance-graph)) |
 | Free API | [/api/state](https://agenticfinancegraph.com/api/state) · [/api/agents](https://agenticfinancegraph.com/api/agents) · [/api/x402-rail](https://agenticfinancegraph.com/api/x402-rail) · [OpenAPI](https://agenticfinancegraph.com/openapi.json) · [llms.txt](https://agenticfinancegraph.com/llms.txt) |
 | Definitions | [Every figure, defined](https://agenticfinancegraph.com/def) |
