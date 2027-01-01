@@ -21,6 +21,15 @@ https://github.com/user-attachments/assets/b51691d0-45da-41ff-b5ef-11361865764c
 
 ## Latest
 
+- **25 Dec 2026 – 1 Jan 2027** — **December is closed: AI agents paid $7.56 million, 34% more than in November. The address check knows more fakes, and the guard refuses a wallet that was taken over.**
+  - **[State of Agent Money, December 2026](https://agenticfinancegraph.com/state-of-agent-money-2026-12)** (1 Jan): 184,296 counted payments worth $7,556,590 from 3,046 agents; payments of $100 or more carried 96.3% of the money. 26,878 look-alike plants on 1,990 agent wallets, and no watched wallet paid one. `npx -y agentic-finance-graph editioncheck 2026-12` checks it from outside (4 of 4 checks pass).
+  - **[Planted copies: two more ways in are watched](https://agenticfinancegraph.com/changelog-january-2027#c-2027-01-01-planted-copies)** (1 Jan): 1,208 more planted addresses on the list, 66,644 in all. Ask about any address, free: `npx -y agentic-finance-graph planted 0x…`.
+  - **[Package 0.7.0 on npm](https://www.npmjs.com/package/agentic-finance-graph)** (1 Jan): the guard, the x402 client hook and the wallet policy refuse a wallet that somebody else has taken over and an address nobody can spend from.
+  - **Two of our fixes are in Coinbase's AgentKit** (merged 1 Jan): [a transfer that was sent but not yet confirmed is no longer called failed](https://github.com/coinbase/agentkit/pull/1556), and [a smart-wallet operation that reverted is reported as failed](https://github.com/coinbase/agentkit/pull/1563).
+  - **[An agent's payment wallet is the one the registry holds, with a signature](https://agenticfinancegraph.com/changelog-january-2027#c-2027-01-01-registry-wallet)** (1 Jan).
+  - **[The live test](https://agenticfinanceguard.com/live-test)** (25 Dec): a real wallet, real money, seven bad bills stopped and five good payments through.
+  - Every entry with its time: [January](https://agenticfinancegraph.com/changelog-january-2027) and [December](https://agenticfinancegraph.com/changelog-december-2026).
+
 - **13–24 Dec 2026** — **Version 2.0 and Agentic Finance Guard: a check before an agent pays, rules for its cards, and the proof of a payment on one page.**
   - **[Agentic Finance Guard](https://agenticfinanceguard.com)** (23 Dec) is the site for people who own agents: [ask before a payment](https://agenticfinanceguard.com/ai-agent-security#try), see payments worth a look, and get alerts on a desk, on Telegram or in your own system.
   - **[Rules for the card your agent pays with](https://agenticfinancegraph.com/changelog-december-2026#c-2026-12-23-cards)** (23 Dec): before each purchase Stripe asks our Gate, and your limits decide.
